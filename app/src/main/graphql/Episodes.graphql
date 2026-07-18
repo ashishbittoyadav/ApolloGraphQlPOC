@@ -1,0 +1,19 @@
+query GetEpisodes($page: Int){
+    episodes(page: $page){
+        results {
+            id,
+            created,
+            air_date,
+            characters {
+                id,
+                name
+            },
+            episode,
+            name
+        },
+        info {
+            next,
+            pages
+        }
+    }
+}
